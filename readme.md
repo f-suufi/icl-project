@@ -1,0 +1,1 @@
+For this project, I created a simple webpage for a local Islamic center that currently does not have a website. The purpose of this webpage is the provide a place where people can find more information about the Islamic center. In the future I aim to add additional pages to the site. 
